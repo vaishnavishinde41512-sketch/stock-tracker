@@ -18,4 +18,5 @@ A Python Stock Portfolio Tracker - Calculate Total Investment.
 
 ## How to Run
 cd "OneDrive\desktop\stock tracker.py"
+
 python "stock tracker.py"
